@@ -53,8 +53,8 @@ Task status changes apply immediately to the UI. If the API call fails, the prev
 ### With Docker
 
 ```bash
-git clone https://github.com/your-name/taskflow-assignment
-cd taskflow-assignment
+git clone https://github.com/Shubhrant05/taskflow-shubhrant.git
+cd taskflow-shubhrant
 cp .env.example .env
 docker compose up --build
 # App available at http://localhost:3000
@@ -63,8 +63,8 @@ docker compose up --build
 ### Without Docker (development)
 
 ```bash
-git clone https://github.com/your-name/taskflow-assignment
-cd taskflow-assignment/frontend
+git clone https://github.com/Shubhrant05/taskflow-shubhrant.git
+cd taskflow-shubhrant/frontend
 npm install
 npm run dev
 # App available at http://localhost:3000
