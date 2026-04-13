@@ -1,6 +1,5 @@
 import { describe, it, expect, vi } from 'vitest'
 import { screen } from '@testing-library/react'
-import userEvent from '@testing-library/user-event'
 import { TaskCard } from '@/components/task-card'
 import { renderWithProviders } from '@/test/render'
 import type { Task, User } from '@/types'

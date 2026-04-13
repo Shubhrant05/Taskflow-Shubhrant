@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeAll, afterAll, beforeEach } from 'vitest'
 import { setupServer } from 'msw/node'
 import { handlers } from '@/mocks/handlers'
-import { users, passwords, projects, tasks, saveDb } from '@/mocks/data'
+import { users, passwords, projects, tasks } from '@/mocks/data'
 
 const server = setupServer(...handlers)
 

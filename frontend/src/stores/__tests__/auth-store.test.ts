@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeAll, afterAll, afterEach, beforeEach } from 'vitest'
+import { describe, it, expect, beforeAll, afterAll, afterEach } from 'vitest'
 import { useAuthStore } from '@/stores/auth-store'
 import { server, testUser, mockToken } from '@/test/helpers'
 import { http, HttpResponse } from 'msw'
